@@ -1,0 +1,376 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2A114C9930D26EAC002D1022 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2A114C9830D26EAC002D1022 /* Assets.xcassets */; };
+		2A114C9C30D26EAC002D1022 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2A114C9B30D26EAC002D1022 /* Preview Assets.xcassets */; };
+		2A114CA830D27061002D1022 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A114CA330D27061002D1022 /* StatsView.swift */; };
+		2A114CA930D27061002D1022 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A114CA430D27061002D1022 /* QuizView.swift */; };
+		2A114CAA30D27061002D1022 /* FocusCafeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A114CA530D27061002D1022 /* FocusCafeApp.swift */; };
+		2A114CAB30D27061002D1022 /* TimerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A114CA630D27061002D1022 /* TimerModel.swift */; };
+		2A114CB030D2A391002D1022 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A114CAF30D2A391002D1022 /* TimerView.swift */; };
+		2A114CB430D2A7FF002D1022 /* pages.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2A114CB130D2A7FF002D1022 /* pages.wav */; };
+		2A114CB530D2A7FF002D1022 /* wind.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2A114CB230D2A7FF002D1022 /* wind.wav */; };
+		2A114CB630D2A7FF002D1022 /* rain.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2A114CB330D2A7FF002D1022 /* rain.wav */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2A114C9130D26EA8002D1022 /* FocusCafe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusCafe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A114C9830D26EAC002D1022 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2A114C9B30D26EAC002D1022 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		2A114CA230D27060002D1022 /* FocusCafe-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "FocusCafe-Bridging-Header.h"; sourceTree = "<group>"; };
+		2A114CA330D27061002D1022 /* StatsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		2A114CA430D27061002D1022 /* QuizView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		2A114CA530D27061002D1022 /* FocusCafeApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FocusCafeApp.swift; sourceTree = "<group>"; };
+		2A114CA630D27061002D1022 /* TimerModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TimerModel.swift; sourceTree = "<group>"; };
+		2A114CAF30D2A391002D1022 /* TimerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		2A114CB130D2A7FF002D1022 /* pages.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = pages.wav; sourceTree = "<group>"; };
+		2A114CB230D2A7FF002D1022 /* wind.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = wind.wav; sourceTree = "<group>"; };
+		2A114CB330D2A7FF002D1022 /* rain.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = rain.wav; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2A114C8E30D26EA8002D1022 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2A114C8830D26EA8002D1022 = {
+			isa = PBXGroup;
+			children = (
+				2A114CA530D27061002D1022 /* FocusCafeApp.swift */,
+				2A114CA430D27061002D1022 /* QuizView.swift */,
+				2A114CA330D27061002D1022 /* StatsView.swift */,
+				2A114CAF30D2A391002D1022 /* TimerView.swift */,
+				2A114CA630D27061002D1022 /* TimerModel.swift */,
+				2A114CB130D2A7FF002D1022 /* pages.wav */,
+				2A114CB330D2A7FF002D1022 /* rain.wav */,
+				2A114CB230D2A7FF002D1022 /* wind.wav */,
+				2A114C9330D26EA8002D1022 /* FocusCafe */,
+				2A114C9230D26EA8002D1022 /* Products */,
+				2A114CA230D27060002D1022 /* FocusCafe-Bridging-Header.h */,
+			);
+			sourceTree = "<group>";
+		};
+		2A114C9230D26EA8002D1022 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2A114C9130D26EA8002D1022 /* FocusCafe.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2A114C9330D26EA8002D1022 /* FocusCafe */ = {
+			isa = PBXGroup;
+			children = (
+				2A114C9830D26EAC002D1022 /* Assets.xcassets */,
+				2A114C9A30D26EAC002D1022 /* Preview Content */,
+			);
+			path = FocusCafe;
+			sourceTree = "<group>";
+		};
+		2A114C9A30D26EAC002D1022 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				2A114C9B30D26EAC002D1022 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2A114C9030D26EA8002D1022 /* FocusCafe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2A114C9F30D26EAC002D1022 /* Build configuration list for PBXNativeTarget "FocusCafe" */;
+			buildPhases = (
+				2A114C8D30D26EA8002D1022 /* Sources */,
+				2A114C8E30D26EA8002D1022 /* Frameworks */,
+				2A114C8F30D26EA8002D1022 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusCafe;
+			productName = FocusCafe;
+			productReference = 2A114C9130D26EA8002D1022 /* FocusCafe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2A114C8930D26EA8002D1022 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					2A114C9030D26EA8002D1022 = {
+						CreatedOnToolsVersion = 14.2;
+						LastSwiftMigration = 1420;
+					};
+				};
+			};
+			buildConfigurationList = 2A114C8C30D26EA8002D1022 /* Build configuration list for PBXProject "FocusCafe" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2A114C8830D26EA8002D1022;
+			productRefGroup = 2A114C9230D26EA8002D1022 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2A114C9030D26EA8002D1022 /* FocusCafe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2A114C8F30D26EA8002D1022 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A114CB630D2A7FF002D1022 /* rain.wav in Resources */,
+				2A114C9C30D26EAC002D1022 /* Preview Assets.xcassets in Resources */,
+				2A114C9930D26EAC002D1022 /* Assets.xcassets in Resources */,
+				2A114CB530D2A7FF002D1022 /* wind.wav in Resources */,
+				2A114CB430D2A7FF002D1022 /* pages.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A114C8D30D26EA8002D1022 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A114CB030D2A391002D1022 /* TimerView.swift in Sources */,
+				2A114CA830D27061002D1022 /* StatsView.swift in Sources */,
+				2A114CAB30D27061002D1022 /* TimerModel.swift in Sources */,
+				2A114CAA30D27061002D1022 /* FocusCafeApp.swift in Sources */,
+				2A114CA930D27061002D1022 /* QuizView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2A114C9D30D26EAC002D1022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2A114C9E30D26EAC002D1022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2A114CA030D26EAC002D1022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FocusCafe/Preview Content\"";
+				DEVELOPMENT_TEAM = 7Y4XRSD48R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ptu.FocusCafe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "FocusCafe-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2A114CA130D26EAC002D1022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FocusCafe/Preview Content\"";
+				DEVELOPMENT_TEAM = 7Y4XRSD48R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ptu.FocusCafe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "FocusCafe-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2A114C8C30D26EA8002D1022 /* Build configuration list for PBXProject "FocusCafe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A114C9D30D26EAC002D1022 /* Debug */,
+				2A114C9E30D26EAC002D1022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2A114C9F30D26EAC002D1022 /* Build configuration list for PBXNativeTarget "FocusCafe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A114CA030D26EAC002D1022 /* Debug */,
+				2A114CA130D26EAC002D1022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2A114C8930D26EA8002D1022 /* Project object */;
+}
